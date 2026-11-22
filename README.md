@@ -11,6 +11,8 @@
 * Contributor - [droidknights/DroidKnightsApp](https://github.com/droidknights/DroidKnightsApp/pulls?q=is%3Apr+assignee%3Achattymin+)
 
 ### **Speaker**
+- [DevFest Android in Korea 2026](https://ticketa.co/en/event/034124ot)
+  - **웹뷰의 악마, iframe 광고 길들이기** - 발표예정
 - [DroidKnight 2026](https://ticketa.co/event/2o8rdpls)
   - **쏟아지는 QA, AI로 살아남기** ([발표자료](https://drive.google.com/file/d/1WLfAmlko37xb4uvHZuDgeZDQX-fDoYRg/view?usp=sharing))
 - [DroidKnight 2024](https://www.droidknights.dev/) - **Lightning Talk Speaker** 
